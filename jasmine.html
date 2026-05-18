@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Professional portfolio of Jasmeen Khatun - Software Developer" />
+    <title>Jasmeen Khatun | Portfolio</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/favicon-32x32.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --primary-color: hsl(317, 94%, 44%);
+        --secondary-color: #ff29b8;
+        --background-color: #f8f9fa;
+        --text-color: #212121;
+        --accent-color: #172583;
+        --hover-color: #0568b9;
+        --shadow-color: rgba(0, 0, 0, 0.137);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-color);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 2rem;
+        line-height: 1.7;
+      }
+
+      .main-container {
+        background-color: #fff;
+        border-radius: 1.5rem;
+        box-shadow: 0 1rem 3rem var(--shadow-color);
+        overflow: hidden;
+        max-width: 1200px;
+        width: 100%;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .main-container:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 1.5rem 4rem var(--shadow-color);
+      }
+
+      .container {
+        padding: 4rem;
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+      }
+
+      .details {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 2.5rem;
+      }
+
+      .details-text h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        letter-spacing: -0.5px;
+        margin-bottom: 1.5rem;
+      }
+
+      .details-text p {
+        font-size: 1.15rem;
+        color: var(--accent-color);
+        margin-top: 1rem;
+        letter-spacing: 0.3px;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .details-text p i {
+        font-size: 1.25rem;
+      }
+
+      .details-logo {
+        display: flex;
+        gap: 1.5rem;
+        margin-top: 2rem;
+      }
+
+      .details-logo a i {
+        font-size: 2.5rem;
+        color: var(--accent-color);
+        transition: all 0.3s ease;
+      }
+
+      .details-logo a i:hover {
+        color: var(--hover-color);
+        transform: translateY(-3px) scale(1.1);
+      }
+
+      .Jasmine img {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 50%;
+        box-shadow: 0 1rem 3rem var(--shadow-color);
+        border: 5px solid #fff;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .Jasmine img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 1.5rem 4rem var(--shadow-color);
+      }
+
+      .details-contribution {
+        background-color: var(--background-color);
+        padding: 2.5rem;
+        border-radius: 1.25rem;
+        line-height: 1.8;
+        color: var(--text-color);
+        font-size: 1.15rem;
+        text-align: justify;
+        box-shadow: inset 0 3px 15px var(--shadow-color);
+      }
+
+      .details-contribution h2 {
+        color: var(--primary-color);
+        margin-bottom: 1.5rem;
+        font-size: 2rem;
+        font-weight: 600;
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          padding: 2.5rem;
+        }
+        
+        .details-text h1 {
+          font-size: 2.5rem;
+        }
+        
+        .Jasmine img {
+          width: 250px;
+          height: 250px;
+        }
+
+        .details-contribution {
+          padding: 2rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .container {
+          padding: 2rem;
+        }
+        
+        .details-text h1 {
+          font-size: 2rem;
+        }
+        
+        .Jasmine img {
+          width: 200px;
+          height: 200px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="container">
+        <div class="details">
+          <div class="details-stuff">
+            <div class="details-text">
+              <h1>Jasmeen Khatun</h1>
+              <p><i class='bx bx-phone'></i>+977 9826301337</p>
+              <p><i class='bx bx-envelope'></i>np05cp4a240210@iic.edu.np</p>
+              <p><i class='bx bx-map'></i>Dharan,Santipath-07</p>
+            </div>
+            <div class="details-logo">
+              <a
+                href="https://www.facebook.com/jasmeen.khatun.961556/about/"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Connect on Facebook"
+              >
+                <i class="bx bxl-facebook-circle"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/j4ssc_?igsh=emJvdnB5cXI3bW1z&utm_source=qr"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Follow on Instagram"
+              >
+                <i class="bx bxl-instagram"></i>
+              </a>
+              
+            </div>
+          </div>
+          <div class="Jasmine">
+            <img src="./image/Jasmine.jpeg" alt="Jasmine - Professional Portrait" />
+          </div>
+        </div>
+
+        <div class="details-contribution">
+          <h2>Project Contribution</h2>
+          <p>
+            She has contributed in making Portfolios of the group members using HTML, CSS, JavaScript and also Feedback Form. She also contributed with the group in Documentation of the page. 
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
